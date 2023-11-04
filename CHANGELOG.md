@@ -3,3 +3,4 @@
 - 2023-10-30: update README with setup instructions
 - 2023-10-30: add .env.example
 - 2023-10-31: add .env.example
+- 2023-11-04: add frontend skeleton
