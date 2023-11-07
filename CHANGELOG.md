@@ -5,3 +5,4 @@
 - 2023-10-31: add .env.example
 - 2023-11-04: add frontend skeleton
 - 2023-11-07: update license headers
+- 2023-11-07: fix nonce handling in mint
