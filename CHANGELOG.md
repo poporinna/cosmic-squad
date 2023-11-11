@@ -11,3 +11,4 @@
 - 2023-11-09: configure hardhat network
 - 2023-11-09: add metadata generation script
 - 2023-11-11: fix mint logic edge case
+- 2023-11-11: bump dependency versions
