@@ -13,3 +13,4 @@
 - 2023-11-11: fix mint logic edge case
 - 2023-11-11: bump dependency versions
 - 2023-11-13: add opensea metadata fields
+- 2023-11-14: bump dependency versions
