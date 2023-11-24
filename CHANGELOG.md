@@ -15,3 +15,4 @@
 - 2023-11-13: add opensea metadata fields
 - 2023-11-14: bump dependency versions
 - 2023-11-24: optimize tokenURI loop
+- 2023-11-24: fix royalty calculation
