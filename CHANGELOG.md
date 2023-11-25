@@ -17,3 +17,4 @@
 - 2023-11-24: optimize tokenURI loop
 - 2023-11-24: fix royalty calculation
 - 2023-11-24: add metadata generation script
+- 2023-11-25: add initial project scaffold
