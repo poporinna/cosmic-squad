@@ -18,3 +18,4 @@
 - 2023-11-24: fix royalty calculation
 - 2023-11-24: add metadata generation script
 - 2023-11-25: add initial project scaffold
+- 2023-11-27: update README with setup instructions
