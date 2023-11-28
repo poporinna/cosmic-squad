@@ -20,3 +20,4 @@
 - 2023-11-25: add initial project scaffold
 - 2023-11-27: update README with setup instructions
 - 2023-11-27: add whitelist merkle verification
+- 2023-11-28: refactor contract for gas efficiency
