@@ -22,3 +22,4 @@
 - 2023-11-27: add whitelist merkle verification
 - 2023-11-28: refactor contract for gas efficiency
 - 2023-11-28: add security notes
+- 2023-11-28: fix mint logic edge case
