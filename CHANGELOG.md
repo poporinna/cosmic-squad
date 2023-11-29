@@ -24,3 +24,4 @@
 - 2023-11-28: add security notes
 - 2023-11-28: fix mint logic edge case
 - 2023-11-29: add batch mint support
+- 2023-11-29: add security notes
