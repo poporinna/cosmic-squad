@@ -28,3 +28,4 @@
 - 2023-11-30: add frontend skeleton
 - 2023-12-06: wire up wallet connect
 - 2023-12-06: add whitelist merkle verification
+- 2023-12-06: add batch mint support
