@@ -26,3 +26,4 @@
 - 2023-11-29: add batch mint support
 - 2023-11-29: add security notes
 - 2023-11-30: add frontend skeleton
+- 2023-12-06: wire up wallet connect
