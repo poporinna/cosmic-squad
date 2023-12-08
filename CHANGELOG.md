@@ -30,3 +30,4 @@
 - 2023-12-06: add whitelist merkle verification
 - 2023-12-06: add batch mint support
 - 2023-12-08: add events for tracking
+- 2023-12-08: fix nonce handling in mint
