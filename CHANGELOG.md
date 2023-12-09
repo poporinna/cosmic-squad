@@ -33,3 +33,4 @@
 - 2023-12-08: fix nonce handling in mint
 - 2023-12-08: update contract compiler
 - 2023-12-09: fix mint logic edge case
+- 2023-12-09: update README with setup instructions
