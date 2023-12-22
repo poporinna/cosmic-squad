@@ -37,3 +37,4 @@
 - 2023-12-18: add batch mint support
 - 2023-12-22: add CI workflow
 - 2023-12-22: add events for tracking
+- 2023-12-22: add events for tracking
