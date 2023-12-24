@@ -39,3 +39,4 @@
 - 2023-12-22: add events for tracking
 - 2023-12-22: add events for tracking
 - 2023-12-24: add CI workflow
+- 2023-12-24: fix nonce handling in mint
