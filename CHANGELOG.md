@@ -42,3 +42,4 @@
 - 2023-12-24: fix nonce handling in mint
 - 2023-12-24: add whitelist merkle verification
 - 2023-12-27: clean up unused imports
+- 2023-12-27: wire up wallet connect
