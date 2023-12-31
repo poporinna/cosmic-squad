@@ -46,3 +46,4 @@
 - 2023-12-28: add .env.example
 - 2023-12-29: add collection config
 - 2023-12-31: fix royalty calculation
+- 2023-12-31: add batch mint support
