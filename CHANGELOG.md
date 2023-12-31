@@ -45,3 +45,4 @@
 - 2023-12-27: wire up wallet connect
 - 2023-12-28: add .env.example
 - 2023-12-29: add collection config
+- 2023-12-31: fix royalty calculation
