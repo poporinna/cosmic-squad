@@ -49,3 +49,4 @@
 - 2023-12-31: add batch mint support
 - 2023-12-31: reduce contract size
 - 2024-01-08: clean up unused imports
+- 2024-01-08: add events for tracking
