@@ -51,3 +51,4 @@
 - 2024-01-08: clean up unused imports
 - 2024-01-08: add events for tracking
 - 2024-01-12: add security notes
+- 2024-01-12: add initial project scaffold
