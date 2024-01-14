@@ -55,3 +55,4 @@
 - 2024-01-12: clean up unused imports
 - 2024-01-13: bump dependency versions
 - 2024-01-14: add .env.example
+- 2024-01-14: add whitelist merkle verification
