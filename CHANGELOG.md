@@ -56,3 +56,4 @@
 - 2024-01-13: bump dependency versions
 - 2024-01-14: add .env.example
 - 2024-01-14: add whitelist merkle verification
+- 2024-01-14: add tests for the allowlist
