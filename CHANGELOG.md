@@ -54,3 +54,4 @@
 - 2024-01-12: add initial project scaffold
 - 2024-01-12: clean up unused imports
 - 2024-01-13: bump dependency versions
+- 2024-01-14: add .env.example
