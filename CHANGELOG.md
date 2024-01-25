@@ -59,3 +59,4 @@
 - 2024-01-14: add tests for the allowlist
 - 2024-01-23: document deployment steps
 - 2024-01-25: fix royalty calculation
+- 2024-01-25: add frontend skeleton
